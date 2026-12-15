@@ -219,3 +219,160 @@ https://twevix-climate.streamlit.app/
           <textarea id="clim-text" rows="2" oninput="scoreClimText()">Amazi y'imvura yuzuye umugezi kandi inkangu yatangiye hafi y'umuhanda.</textarea>
           <div class="stat-row">
             <span>Sentiment Polarity:</span>
+            <strong id="clim-pol" style="color:#F87171;">Urgent Negative (-0.89)</strong>
+          </div>
+          <div class="stat-row">
+            <span>Climate Triage Flag:</span>
+            <strong id="clim-flag" style="color:#FBBF24;">🚨 Flood / Landslide Early Warning</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="modules">
+    <div class="container">
+      <div class="section-header">
+        <h2>Eight Intelligence Engines Powering Twevix Climate™</h2>
+        <p>Zero raw household or meter-owner PII stored. Every run issues a verifiable TVX-CLIM- SHA-256 receipt.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <span class="card-tag">ENGINE 00</span>
+          <h3>Zero-Trust Telemetry &amp; Meter PII Gate</h3>
+          <p>Strips meter-owner names, NIDs, and phone numbers while catching dead sensors and negative readings.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">ENGINE 01</span>
+          <h3>14-Day Rainfall &amp; Micro-Grid Forecaster</h3>
+          <p>Holt-Winters seasonal forecasting for watershed runoff, flood cutoffs, and solar battery load.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">ENGINE 02</span>
+          <h3>Sensor Drift &amp; Water-Leak Auditor</h3>
+          <p>IsolationForest outlier detection catching battery voltage drops, pipeline leaks, and station drift.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">ENGINE 03</span>
+          <h3>Adaptation Grant &amp; Green-Job Equity Auditor</h3>
+          <p>Audits demographic parity (80% rule) across female-headed households, rural districts, and youth.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">ENGINE 04</span>
+          <h3>Resilience ROI &amp; Climate Regime Drift (PSI)</h3>
+          <p>Tracks Population Stability Index across seasonal shifts and models 36-month adaptation savings.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">ENGINE 05</span>
+          <h3>Twevix Polyglot™ Community Hazard NLP</h3>
+          <p>Scores flood, landslide, and grid alerts across 8 African &amp; international languages via single or batch CSV.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">ENGINE 06</span>
+          <h3>Executive Resilience &amp; Energy Loss Calculator</h3>
+          <p>Estimates annual avoided downtime and flood losses across micro-grids and water stations.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">ENGINE 07</span>
+          <h3>Climate Schema, SOPs &amp; Pulse Receipts</h3>
+          <p>Downloadable telemetry CSV templates and tamper-evident TVX-CLIM SHA-256 verification receipts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>30-Day Paid Diagnostic &amp; Deployment</h2>
+        <p>Start with a bounded 30-day check using one de-identified telemetry or micro-grid export.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div>
+            <span class="card-tag">PUBLIC SANDBOX</span>
+            <h3>Interactive Demo</h3>
+            <div class="price-amount">0 RWF <span>/ free access</span></div>
+            <ul class="price-list">
+              <li>All 8 Climate AI engines on synthetic fixtures</li>
+              <li>Interactive rainfall &amp; sensor anomaly exploration</li>
+              <li>Multilingual community alert NLP tester</li>
+              <li>Downloadable telemetry CSV schema templates</li>
+            </ul>
+          </div>
+          <a href="https://twevix-climate.streamlit.app/" target="_blank" rel="noopener" class="btn btn-outline">
+            Open Live Demo →
+          </a>
+        </div>
+
+        <div class="price-card featured">
+          <div>
+            <span class="card-tag">30-DAY PAID DIAGNOSTIC</span>
+            <h3>Twevix Climate™</h3>
+            <div class="price-amount">500,000 RWF <span>/ 30 days</span></div>
+            <ul class="price-list">
+              <li>Continue Day 31 at 200,000 RWF/mo (200k credited)</li>
+              <li>1 telemetry or micro-grid CSV export (60–90 days)</li>
+              <li>Hygiene check, anomaly audit &amp; Pulse SHA-256 receipts</li>
+              <li>30-minute Day-30 executive review</li>
+            </ul>
+          </div>
+          <a href="mailto:climate@https://twevix.com" class="btn btn-primary">
+            Request Diagnostic Invoice →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>TWEVIX CLIMATE™</strong> — By <strong>TWEVIX Z LTD</strong> (UK &amp; Rwanda)<br />
+        <span>Contact: climate@twevix.com • Zero Raw PII Storage</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://twevix.com">Twevix™ Main</a>
+        <a href="https://care.twevix.com/">Twevix Care™</a>
+        <a href="https://agro.twevix.com/">Twevix Agro™</a>
+        <a href="https://enterprise.twevix.com/">Twevix Enterprise™</a>
+        <a href="https://pulse.twevix.com/">Twevix Pulse™</a>
+        <a href="https://techyatchlab.com/">Techyatch Lab™</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const climSamples = {
+      rw: "Amazi y'imvura yuzuye umugezi kandi inkangu yatangiye hafi y'umuhanda.",
+      sw: "Mafuriko yameharibu daraja na visima vya maji vimechafuliwa katika kijiji chetu.",
+      fr: "Le mini-réseau solaire est en panne depuis hier soir et les batteries sont vides.",
+      en: "Flash flood warning triggered along the valley and main water pipe pressure dropped."
+    };
+    function updateClimSandbox() {
+      const pct = parseFloat(document.getElementById("clim-pct").value);
+      document.getElementById("clim-pct-val").textContent = pct + "%";
+      const saved = 8 * 3500000 * (pct / 100);
+      document.getElementById("clim-saved").textContent = "+" + Math.round(saved).toLocaleString() + " RWF";
+    }
+    function updateClimNLP() {
+      const lang = document.getElementById("clim-lang").value;
+      document.getElementById("clim-text").value = climSamples[lang];
+      scoreClimText();
+    }
+    function scoreClimText() {
+      const t = document.getElementById("clim-text").value.toLowerCase();
+      let pol = "Neutral (+0.14)", flag = "📋 Routine Environmental Report";
+      if (t.includes("inkangu") || t.includes("mafuriko") || t.includes("flood") || t.includes("yuzuye")) {
+        pol = "Urgent Negative (-0.89)"; flag = "🚨 Flood / Landslide Early Warning";
+      } else if (t.includes("solaire") || t.includes("panne") || t.includes("pipe") || t.includes("grid")) {
+        pol = "Urgent Negative (-0.75)"; flag = "⚡ Micro-Grid / Water Alert";
+      }
+      document.getElementById("clim-pol").textContent = pol;
+      document.getElementById("clim-flag").textContent = flag;
+    }
+  </script>
+</body>
+</html>
