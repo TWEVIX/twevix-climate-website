@@ -99,11 +99,22 @@
     }
 
     section { padding: 72px 0; border-bottom: 1px solid var(--border); }
-      .section-header {
-      max-width: 720px;
-      margin: 0 auto 40px;
+        .section-header {
+      max-width: 780px;
+      margin: 0 auto 44px;
       text-align: center;
     }
+    .section-header h2 {
+      font-size: clamp(2.1rem, 3.6vw, 2.65rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
 
 
     .grid-4 {
