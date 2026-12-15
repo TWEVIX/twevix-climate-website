@@ -1,0 +1,217 @@
+html_content = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Twevix Climate™ | Predictive Environmental Telemetry, Micro-Grid &amp; Resilience AI</title>
+  <meta name="description" content="Predictive rainfall and flood forecasting, solar micro-grid anomaly auditing, multilingual community hazard NLP, and SHA-256 resilience receipts by TWEVIX Z LTD." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <style>
+    :root {
+      --bg-primary: #0B192C;
+      --bg-secondary: #112240;
+      --bg-card: #152A4E;
+      --accent: #0EA5E9;
+      --accent-hover: #0284C7;
+      --teal: #10B981;
+      --text-main: #F8FAFC;
+      --text-muted: #94A3B8;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(11, 25, 44, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 92px;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img { width: 68px; height: 68px; border-radius: 14px; object-fit: contain; }
+    .brand-title { font-weight: 800; font-size: 1.25rem; line-height: 1.2; }
+    .brand-title span { color: var(--accent); }
+    .brand-sub { font-size: 0.82rem; color: var(--text-muted); }
+
+    .nav-links { display: flex; align-items: center; gap: 24px; font-size: 0.95rem; color: var(--text-muted); }
+    .nav-links a:hover { color: var(--text-main); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 0.95rem;
+      transition: all 0.2s ease; cursor: pointer; border: none;
+    }
+    .btn-primary { background: var(--accent); color: #0B192C; }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .btn-outline { background: transparent; color: var(--text-main); border: 1px solid var(--border); }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+    .hero {
+      padding: 72px 0 64px;
+      background: radial-gradient(circle at top right, rgba(14, 165, 233, 0.14), transparent 55%);
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(14, 165, 233, 0.14); color: var(--accent);
+      font-size: 0.82rem; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 18px;
+      border: 1px solid rgba(14, 165, 233, 0.35);
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.3rem);
+      line-height: 1.15; font-weight: 800; max-width: 840px; margin-bottom: 18px;
+    }
+    .hero h1 em { font-style: normal; color: var(--accent); }
+    .hero p { font-size: 1.1rem; color: var(--text-muted); max-width: 720px; margin-bottom: 28px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 40px; }
+
+    .sandbox-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px; margin-top: 24px;
+    }
+    .sandbox-card {
+      background: var(--bg-secondary); border: 1px solid var(--border);
+      border-radius: 16px; padding: 26px;
+    }
+    .sandbox-card h3 { font-size: 1.12rem; margin-bottom: 10px; color: var(--accent); }
+    .sandbox-card p, .sandbox-card label { font-size: 0.93rem; color: var(--text-muted); }
+    .sandbox-card input[type="range"] { width: 100%; margin: 12px 0 16px; accent-color: var(--accent); }
+    .stat-row { display: flex; justify-content: space-between; padding: 8px 0; border-top: 1px solid var(--border); }
+    .stat-row strong { color: var(--teal); }
+    select, textarea {
+      width: 100%; background: var(--bg-card); color: var(--text-main);
+      border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+      font-family: inherit; font-size: 0.92rem; margin: 10px 0;
+    }
+
+    section { padding: 72px 0; border-bottom: 1px solid var(--border); }
+    .section-header { max-width: 720px; margin-bottom: 40px; }
+    .section-header h2 { font-size: 1.95rem; font-weight: 800; margin-bottom: 10px; }
+    .section-header p { color: var(--text-muted); }
+
+    .grid-4 {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--bg-secondary); border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px;
+    }
+    .card:hover { border-color: var(--accent); }
+    .card-tag {
+      display: inline-block; font-size: 0.76rem; font-weight: 700;
+      color: var(--accent); background: rgba(14, 165, 233, 0.12);
+      padding: 4px 10px; border-radius: 6px; margin-bottom: 12px;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { font-size: 0.9rem; color: var(--text-muted); }
+
+    .pricing-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .price-card {
+      background: var(--bg-secondary); border: 1px solid var(--border);
+      border-radius: 18px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .price-card.featured {
+      border: 2px solid var(--accent);
+      background: linear-gradient(180deg, rgba(14, 165, 233, 0.08), var(--bg-secondary));
+    }
+    .price-amount { font-size: 1.9rem; font-weight: 800; margin: 10px 0 6px; }
+    .price-amount span { font-size: 0.92rem; font-weight: 500; color: var(--text-muted); }
+    .price-list { list-style: none; margin: 18px 0 24px; }
+    .price-list li { padding: 7px 0; color: var(--text-muted); font-size: 0.92rem; border-bottom: 1px solid rgba(148, 163, 184, 0.1); }
+    .price-list li::before { content: "✔ "; color: var(--accent); font-weight: 700; }
+
+    footer { padding: 44px 0; color: var(--text-muted); font-size: 0.9rem; }
+    .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <img src="twevixclimate_logo.png" alt="Twevix Climate Logo" />
+        <div>
+          <div class="brand-title">Twevix <span>Climate™</span></div>
+          <div class="brand-sub">by TWEVIX Z LTD • Environmental Telemetry &amp; Resilience AI</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#sandbox">Climate AI &amp; Polyglot NLP</a>
+        <a href="#modules">8 Engines</a>
+        <a href="#pricing">Pricing</a>
+        <a href="https://twevix.com">Verify on Pulse ↗</a>
+      </nav>
+      <a href="https://streamlit.app" target="_blank" rel="noopener" class="btn btn-primary">
+        Launch App →
+      </a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="container">
+      <div class="badge">🌦️ APPLIED CLIMATE TECH + MICRO-GRID TELEMETRY • UK &amp; RWANDA</div>
+      <h1>Predictive Climate Time-Series, <em>Micro-Grid Telemetry</em> &amp; Community Flood NLP.</h1>
+      <p>
+        Built for <strong>climate resilience agencies, solar micro-grids, water utilities, and adaptation programs</strong>.
+        Forecast 14-day rainfall and drought risks, detect sensor drift and water leaks, analyze multilingual community hazard alerts,
+        and anchor <strong>SHA-256 verified resilience audits</strong> on TWEVIX PULSE™.
+      </p>
+      <div class="hero-cta">
+        <a href="https://streamlit.app" target="_blank" rel="noopener" class="btn btn-primary">
+          Launch Twevix Climate™ App →
+        </a>
+        <a href="#pricing" class="btn btn-outline">
+          30-Day Paid Diagnostic (500,000 RWF)
+        </a>
+      </div>
+
+      <div id="sandbox" class="sandbox-grid">
+        <div class="sandbox-card">
+          <h3>📈 Case 01: Micro-Grid &amp; Watershed Loss Audit</h3>
+          <label>Outage &amp; Water-Leak Reduction Target: <strong id="clim-pct-val" style="color:#F8FAFC;">26%</strong></label>
+          <input type="range" id="clim-pct" min="10" max="50" value="26" oninput="updateClimSandbox()" />
+          <div class="stat-row">
+            <span>Projected Annual Avoided Loss (8 Sites):</span>
+            <strong id="clim-saved">+7,280,000 RWF</strong>
+          </div>
+          <div class="stat-row">
+            <span>Grid Uptime Gain:</span>
+            <strong id="clim-uptime">+99.2% availability</strong>
+          </div>
+        </div>
+
+        <div class="sandbox-card">
+          <h3>🗣️ Case 02: Twevix Polyglot™ Community Hazard NLP</h3>
+          <select id="clim-lang" onchange="updateClimNLP()">
+            <option value="rw">🇷🇼 Kinyarwanda (Rwanda)</option>
+            <option value="sw">🇰🇪 Swahili (East Africa)</option>
+            <option value="fr">🇫🇷 French (Francophone Africa)</option>
+            <option value="en">🇬🇧 English (Global)</option>
+          </select>
+          <textarea id="clim-text" rows="2" oninput="scoreClimText()">Amazi y'imvura yuzuye umugezi kandi inkangu yatangiye hafi y'umuhanda.</textarea>
+          <div class="stat-row">
+            <span>Sentiment Polarity:</span>
