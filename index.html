@@ -117,46 +117,34 @@
 
 
 
-     /* === FLASHY TOP COLORS & MATCHING BADGES FOR THE 8 ENGINES === */
-    #modules .grid-4 .card {
+    .grid-4 {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--bg-secondary); border: 1px solid var(--border);
       border-top-width: 4px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border-radius: 16px; padding: 24px;
     }
-    #modules .grid-4 .card:hover {
-      transform: translateY(-3px);
+    .card:hover { border-color: var(--accent); }
+    .card-tag {
+      display: inline-block; font-size: 0.76rem; font-weight: 700;
+      color: var(--accent); background: rgba(14, 165, 233, 0.12);
+      padding: 4px 10px; border-radius: 6px; margin-bottom: 12px;
     }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { font-size: 0.9rem; color: var(--text-muted); }
 
-    /* Engine 00: Electric Cyan */
-    #modules .grid-4 .card:nth-child(1) { border-top-color: #00F5D4; box-shadow: 0 -4px 18px rgba(0, 245, 212, 0.14); }
-    #modules .grid-4 .card:nth-child(1) .card-tag { color: #00F5D4; background: rgba(0, 245, 212, 0.12); }
+    /* Top edge colors only */
+    #modules .grid-4 .card:nth-child(1) { border-top-color: #00F5D4; }
+    #modules .grid-4 .card:nth-child(2) { border-top-color: #00BBF9; }
+    #modules .grid-4 .card:nth-child(3) { border-top-color: #10B981; }
+    #modules .grid-4 .card:nth-child(4) { border-top-color: #FBBF24; }
+    #modules .grid-4 .card:nth-child(5) { border-top-color: #FB5607; }
+    #modules .grid-4 .card:nth-child(6) { border-top-color: #FF006E; }
+    #modules .grid-4 .card:nth-child(7) { border-top-color: #9B5DE5; }
+    #modules .grid-4 .card:nth-child(8) { border-top-color: #AACC00; }
 
-    /* Engine 01: Bright Sky Blue */
-    #modules .grid-4 .card:nth-child(2) { border-top-color: #00BBF9; box-shadow: 0 -4px 18px rgba(0, 187, 249, 0.14); }
-    #modules .grid-4 .card:nth-child(2) .card-tag { color: #00BBF9; background: rgba(0, 187, 249, 0.12); }
-
-    /* Engine 02: Neon Emerald */
-    #modules .grid-4 .card:nth-child(3) { border-top-color: #10B981; box-shadow: 0 -4px 18px rgba(16, 185, 129, 0.14); }
-    #modules .grid-4 .card:nth-child(3) .card-tag { color: #34D399; background: rgba(16, 185, 129, 0.14); }
-
-    /* Engine 03: Solar Gold */
-    #modules .grid-4 .card:nth-child(4) { border-top-color: #FBBF24; box-shadow: 0 -4px 18px rgba(251, 191, 36, 0.14); }
-    #modules .grid-4 .card:nth-child(4) .card-tag { color: #FBBF24; background: rgba(251, 191, 36, 0.12); }
-
-    /* Engine 04: Vibrant Coral / Orange */
-    #modules .grid-4 .card:nth-child(5) { border-top-color: #FB5607; box-shadow: 0 -4px 18px rgba(251, 86, 7, 0.14); }
-    #modules .grid-4 .card:nth-child(5) .card-tag { color: #FF7B3A; background: rgba(251, 86, 7, 0.14); }
-
-    /* Engine 05: Neon Magenta / Pink */
-    #modules .grid-4 .card:nth-child(6) { border-top-color: #FF006E; box-shadow: 0 -4px 18px rgba(255, 0, 110, 0.14); }
-    #modules .grid-4 .card:nth-child(6) .card-tag { color: #FF4D94; background: rgba(255, 0, 110, 0.14); }
-
-    /* Engine 06: Electric Violet */
-    #modules .grid-4 .card:nth-child(7) { border-top-color: #9B5DE5; box-shadow: 0 -4px 18px rgba(155, 93, 229, 0.14); }
-    #modules .grid-4 .card:nth-child(7) .card-tag { color: #C084FC; background: rgba(155, 93, 229, 0.14); }
-
-    /* Engine 07: Luminous Lime */
-    #modules .grid-4 .card:nth-child(8) { border-top-color: #AACC00; box-shadow: 0 -4px 18px rgba(170, 204, 0, 0.14); }
-    #modules .grid-4 .card:nth-child(8) .card-tag { color: #D4FC79; background: rgba(170, 204, 0, 0.14); }
 
 
     .pricing-grid {
