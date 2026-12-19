@@ -237,12 +237,34 @@ https://twevix-climate.streamlit.app/
 
         <div class="sandbox-card">
           <h3>🗣️ Case 02: Twevix Polyglot™ Community Hazard NLP</h3>
-          <select id="clim-lang" onchange="updateClimNLP()">
-            <option value="rw">🇷🇼 Kinyarwanda (Rwanda)</option>
-            <option value="sw">🇰🇪 Swahili (East Africa)</option>
-            <option value="fr">🇫🇷 French (Francophone Africa)</option>
-            <option value="en">🇬🇧 English (Global)</option>
+                   <select id="clim-lang" onchange="updateClimNLP()">
+            <optgroup label="Africa">
+              <option value="rw">🇷🇼 Kinyarwanda (Rwanda / East Africa)</option>
+              <option value="sw">🇰🇪 Swahili / Kiswahili (East &amp; Central Africa)</option>
+              <option value="ha">🇳🇬 Hausa (West Africa)</option>
+              <option value="yo">🇳🇬 Yoruba (West Africa)</option>
+              <option value="pcm">🇳🇬 Nigerian Pidgin (West Africa)</option>
+              <option value="am">🇪🇹 Amharic (Ethiopia / Horn of Africa)</option>
+              <option value="zu">🇿🇦 isiZulu (Southern Africa)</option>
+            </optgroup>
+            <optgroup label="Arab World &amp; MENA">
+              <option value="ar">🌍 Arabic (MENA / North Africa)</option>
+            </optgroup>
+            <optgroup label="Asia">
+              <option value="zh">🇨🇳 Mandarin Chinese (East Asia)</option>
+              <option value="hi">🇮🇳 Hindi (South Asia)</option>
+              <option value="id">🇮🇩 Bahasa Indonesia / Malay (Southeast Asia)</option>
+              <option value="ja">🇯🇵 Japanese (East Asia)</option>
+            </optgroup>
+            <optgroup label="Western &amp; Global Universal">
+              <option value="en">🇬🇧 English (UK / US / Global)</option>
+              <option value="fr">🇫🇷 French (Europe / Francophone Africa)</option>
+              <option value="es">🇪🇸 Spanish (Spain / Latin America)</option>
+              <option value="pt">🇵🇹 Portuguese (Lusophone Africa / Brazil / EU)</option>
+              <option value="de">🇩🇪 German (DACH / EU)</option>
+            </optgroup>
           </select>
+
           <textarea id="clim-text" rows="2" oninput="scoreClimText()">Amazi y'imvura yuzuye umugezi kandi inkangu yatangiye hafi y'umuhanda.</textarea>
           <div class="stat-row">
             <span>Sentiment Polarity:</span>
